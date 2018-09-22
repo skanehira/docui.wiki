@@ -1,6 +1,9 @@
 # About docui
-This is simple gui docker client on terminal.  
-This only support Linux/Mac.  
+docui is a simple GUI tool for docker running on terminal.
+Supported OS is Linux / Mac only.
+
+Also, although it supports UNIX domain socket only,
+TCP socket will be supported in the future as well.
 
 # Installation
 If you not install golang,  
@@ -104,12 +107,14 @@ It must be absolute path.
 Selected image id.
 
 - Env  
+The environment variable setting value can not be defined using a variable like `$PATH`.  
 If you want to add multiple environment variables,  
 Please input as below.
 
 ```
-GOPATH=~/go,GOBIN=$GOPATH/bin,PATH=$PATH:$GOBIN
+GOPATH=~/go,GOBIN=~/go/bin
 ```
+
 
 - Cmd
 If you want to add command arguments,  
