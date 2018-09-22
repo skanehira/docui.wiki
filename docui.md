@@ -1,9 +1,9 @@
 # About docui
-docui is a simple GUI tool for docker running on terminal.
-Supported OS is Linux / Mac only.
+docui is a simple GUI tool for docker running on terminal.  
+Supported OS is Linux / Mac only.  
 
-Also, although it supports UNIX domain socket only,
-TCP socket will be supported in the future as well.
+Also, although it supports UNIX domain socket only,  
+tcp socket will be supported in the future as well.  
 
 # Installation
 If you not install golang,  
